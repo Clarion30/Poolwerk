@@ -270,6 +270,12 @@ Inzwischen ist die Trägerplatine im Gehäuse eingebaut. So sieht der Aufbau jet
 
 Für Version 3 sind zusätzlich Bestückungsplätze für das ProCon.cl-Chlormodul und das Eigenbau-Chlormodul geplant. Auch die Auswertung für Wasserfühler kommt auf die Platine. Die Empfindlichkeit lässt sich dort einstellen. Die Spannung am Fühler wird regelmäßig umgepolt, um Korrosion an den Fühlerkontakten zu verringern.
 
+### Vorschau auf Version 3
+
+So sieht der aktuelle Entwurf der Trägerplatine als 3D-Modell aus. Grundlage ist der PCB-Stand V34.2 vom 2. Dezember 2026.
+
+![3D-Ansicht der aktuellen Poolwerk-Trägerplatine V34.2 als Vorschau auf Version 3](bilder/poolwerk-v3-pcb-3d-vorschau.jpg)
+
 ## Projektstand und Anleitung
 
 Bisher läuft Poolwerk an meinem eigenen Pool. Später sollen im kleinen Kreis noch weitere Pools dazukommen.
