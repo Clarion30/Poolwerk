@@ -253,11 +253,16 @@ Die Verkabelung ist noch etwas wild, das sieht man auf dem Foto. Ich habe beim A
 
 </details>
 
-Für V2.0 bereite ich eine Trägerplatine vor, die ins Gehäuse passt. Die Module werden darauf gesteckt, damit ich weniger einzeln verkabeln muss.
+Die erste Trägerplatine ist inzwischen da und ich bin am Bestücken. Buchsenleisten, Klemmen und einige Bauteile sitzen schon drauf. Die Module werden später aufgesteckt, damit ich weniger einzeln verkabeln muss.
 
-![Poolwerk V2.0 – Trägerplatine in Vorbereitung](bilder/poolwerk-v2-traegerplatine-vorbereitung.png)
+![Poolwerk-Trägerplatine beim Bestücken auf dem Arbeitstisch](bilder/poolwerk-traegerplatine-bestueckung.jpg)
 
-Das Bild oben zeigt die Planung in Fusion.
+<details>
+<summary>Die vorherige Planung in Fusion</summary>
+
+![Planung der Poolwerk-Trägerplatine in Fusion](bilder/poolwerk-v2-traegerplatine-vorbereitung.png)
+
+</details>
 
 ## Projektstand und Anleitung
 
