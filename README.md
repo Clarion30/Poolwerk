@@ -242,7 +242,7 @@ Die Grundzeichnung zeigt die Anordnung der Elektronik. Zusätzliche Halterungen 
 
 ## Aufbau und Trägerplatine
 
-Die Verkabelung ist noch etwas wild, das sieht man auf dem Foto. Ich habe beim Aufbau immer wieder etwas ergänzt und umgebaut.
+So sah der frühere Aufbau aus. Die Verkabelung ist noch etwas wild, weil ich immer wieder etwas ergänzt und umgebaut habe.
 
 ![Offene Steuerung mit Modulen und Verdrahtung](bilder/steuerung-prototyp-offen.jpg)
 
@@ -253,7 +253,7 @@ Die Verkabelung ist noch etwas wild, das sieht man auf dem Foto. Ich habe beim A
 
 </details>
 
-Die erste Trägerplatine ist inzwischen da und ich bin am Bestücken. Buchsenleisten, Klemmen und einige Bauteile sitzen schon drauf. Die Module werden später aufgesteckt, damit ich weniger einzeln verkabeln muss.
+Hier war die erste Trägerplatine noch beim Bestücken. Die Module werden aufgesteckt, damit ich weniger einzeln verkabeln muss.
 
 ![Poolwerk-Trägerplatine beim Bestücken auf dem Arbeitstisch](bilder/poolwerk-traegerplatine-bestueckung.jpg)
 
@@ -263,6 +263,12 @@ Die erste Trägerplatine ist inzwischen da und ich bin am Bestücken. Buchsenlei
 ![Planung der Poolwerk-Trägerplatine in Fusion](bilder/poolwerk-v2-traegerplatine-vorbereitung.png)
 
 </details>
+
+Inzwischen ist die Trägerplatine im Gehäuse eingebaut. So sieht der Aufbau jetzt mit den aufgesteckten Modulen und angeschlossenen Kabeln aus:
+
+![Poolwerk-Trägerplatine mit Modulen und Verkabelung im geöffneten Gehäuse](bilder/poolwerk-traegerplatine-eingebaut.jpg)
+
+Für Version 3 sind zusätzlich Bestückungsplätze für das ProCon.cl-Chlormodul und das Eigenbau-Chlormodul geplant. Auch die Auswertung für Wasserfühler A kommt auf die Platine. Die Empfindlichkeit lässt sich dort einstellen. Die Spannung am Fühler wird regelmäßig umgepolt, um Korrosion an den Fühlerkontakten zu verringern.
 
 ## Projektstand und Anleitung
 
