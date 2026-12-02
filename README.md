@@ -268,7 +268,7 @@ Inzwischen ist die Trägerplatine im Gehäuse eingebaut. So sieht der Aufbau jet
 
 ![Poolwerk-Trägerplatine mit Modulen und Verkabelung im geöffneten Gehäuse](bilder/poolwerk-traegerplatine-eingebaut.jpg)
 
-Für Version 3 sind zusätzlich Bestückungsplätze für das ProCon.cl-Chlormodul und das Eigenbau-Chlormodul geplant. Auch die Auswertung für Wasserfühler A kommt auf die Platine. Die Empfindlichkeit lässt sich dort einstellen. Die Spannung am Fühler wird regelmäßig umgepolt, um Korrosion an den Fühlerkontakten zu verringern.
+Für Version 3 sind zusätzlich Bestückungsplätze für das ProCon.cl-Chlormodul und das Eigenbau-Chlormodul geplant. Auch die Auswertung für Wasserfühler kommt auf die Platine. Die Empfindlichkeit lässt sich dort einstellen. Die Spannung am Fühler wird regelmäßig umgepolt, um Korrosion an den Fühlerkontakten zu verringern.
 
 ## Projektstand und Anleitung
 
